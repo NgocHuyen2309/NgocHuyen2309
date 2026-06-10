@@ -57,7 +57,7 @@
 
 <div align="center">
   <br/>
-  <img src="https://profile-counter.glitch.me/NgocHuyen2309/count.svg" />
+  <img src="https://komarev.com/ghpvc/?username=NgocHuyen2309&color=8b5cf6&style=flat-square&label=VISITORS" alt="Profile Views" />
 </div>
 
 <div align="center">
